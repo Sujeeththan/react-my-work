@@ -1,9 +1,11 @@
 import React from 'react'
 
-function about() {
+function About() {
   return (
-    <div>about</div>
+    <div>
+        About Page
+    </div>
   )
 }
 
-export default about
+export default About

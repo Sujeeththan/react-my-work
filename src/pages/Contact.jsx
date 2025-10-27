@@ -1,9 +1,11 @@
 import React from 'react'
 
-function contact() {
+function Contact() {
   return (
-    <div>contact</div>
+    <div>
+        Contact Page
+    </div>
   )
 }
 
-export default contact
+export default Contact
