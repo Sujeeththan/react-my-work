@@ -10,6 +10,8 @@ function Header() {
         <Link to={"/"}>Home</Link> <br />
         <Link to={"/about"}>About</Link> <br />
         <Link to={"/contact"}>Contact</Link>
+        <Link to={"/formvalidation"}>FormValidation</Link>
+        
         </li>
        </ul>
       </nav>
